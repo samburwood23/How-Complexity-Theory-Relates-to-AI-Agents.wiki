@@ -34,7 +34,7 @@ Quantum computation uses interference to reduce search and verification time acr
 solution spaces. Where classical computers must explore paths explicitly, quantum systems
 explore them in parallel via superposition and eliminate incorrect paths.
 
-## Statistical â€œGapsâ€ & Metaphors
+## Statistical gaps & Metaphors
 Verification (checking a solution) requires less information than generation (finding one).
 Quantum systems show how sampling from many solutions at once may reduce complexity.
 
