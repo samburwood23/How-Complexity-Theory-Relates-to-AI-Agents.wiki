@@ -9,6 +9,13 @@ systems, organizations, finance, and human behavior.
 Knowledge frameworks emphasize:
 - *Knowing that* (verification)
 - *Knowing how* (generation)
+flowchart TD
+    ManyBehaviours[Possible Behaviours]
+    Context[Environmental Context]
+    Observe[Observation / Survey]
+    Behaviour[Observed Behaviour]
+
+    ManyBehaviours --> Context --> Observe --> Behaviour
 
 Quantum analogies illustrate why observation collapses ambiguity into outcomes.
 
@@ -17,6 +24,20 @@ Banks verify transactions more easily than they create profitable financial stra
 
 ### Risk Modeling
 Observing risk metrics is easier than generating risk-free strategies.
+flowchart LR
+    Data[Collect Data]
+    Verify[Verify Transaction / Risk]
+    Monitor[Monitor Metrics]
+    Report[Report Findings]
+
+    Research[Research New Products]
+    Explore[Explore new strategies]
+    Simulate[Simulate Market Behaviours]
+    Deploy[Deploy Innovation]
+
+    Data --> Verify --> Monitor --> Report
+    Research --> Explore --> Simulate --> Deploy
+
 
 ### Algorithmic Trading
 Backtesting verifies performance easily; generating a profitable strategy is exploratory.
