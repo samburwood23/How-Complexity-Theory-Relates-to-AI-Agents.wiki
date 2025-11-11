@@ -611,6 +611,3 @@ resource "aws_instance" "prod_2" { ... }
 
 Could quantum computing change this?
 
-```mermaid
-flowchart LR
-    A[Classical 
